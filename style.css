@@ -1,0 +1,38 @@
+body{
+    font-family: "Poppins", sans-serif;
+    background-image: url("https://wallpapers-clan.com/wp-content/uploads/2026/02/lofi-datsun-240z-palm-trees-retro-sunset-desktop-wallpaper-cover.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.card {
+  position: relative; 
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  background-color: transparent;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+
+.main{
+    align-items: center;
+    border: 1px solid transparent;
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+.text{
+    position: relative;
+    z-index: 2;
+}
